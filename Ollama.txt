@@ -1,0 +1,51 @@
+Ollama : American company
+- Ollama is an open-source AI model runtime, not an AI model provider in the same sense as Meta or OpenAI. It simplifies running and managing existing AI models locally.
+
+Installation : 
+
+- Install Ollama - irm https://ollama.com/install.ps1 | iex
+- Streamlit - 
+- py -m streamlit run .\streamlittest.py //-m - module	
+
+- Install LangChain - pip install langchain langchain-community
+		    - python -m pip install -U langchain-classic
+
+
+wb - write binary mode
+
+Private AI : Ollama : 
+------------------
+
+1. Ollama
+
+2. LangChain : 
+--------------
+- Langchain is open-source framework used to build AI applications using Large language Models(LLMs) such as GPT, Claude and Llama.
+- Without LangChain, you may need to write separate code to:
+
+Connect to an LLM.
+Manage conversation history.
+Retrieve information from documents.
+Connect external tools and APIs.	
+Process the LLM's responses.
+
+
+LangChain	Framework for building applications using LLMs
+LangGraph	Framework for building stateful AI agents and workflows
+
+LangChain: Helps build LLM-powered applications.
+MCP: Standardizes how AI applications connect to external tools and data sources.
+LangGraph: Helps manage complex, stateful AI agent workflows.
+
+3. Long Text Chunk - Longchain
+
+4. Vectorization - spacy 
+	- py -m pip install -U spacy
+	- py -m spacy download en_core_web_md
+
+5. Chat with your Note
+6. Chat with your diary
+
+-------------------------------------------------
+3. CrewAI : 
+
