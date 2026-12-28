@@ -1,0 +1,117 @@
+Ollama : American company
+- Ollama is an open-source AI model runtime, not an AI model provider in the same sense as Meta or OpenAI. It simplifies running and managing existing AI models locally.
+
+---------------------------------
+Installation : 
+
+- Install Ollama - irm https://ollama.com/install.ps1 | iex
+- Streamlit - 
+- py -m streamlit run .\streamlittest.py //-m - module	
+
+- Install LangChain - pip install langchain langchain-community
+		    - python -m pip install -U langchain-classic
+- python -m pip install torch transformers trl unsloth
+
+wb - write binary mode
+
+-------------------------------
+
+Model weights: The model's learned parameters.
+Gradients: Values used to update model weights.
+Activations: Intermediate calculations during training.
+Optimizer states: Information used to update the model.
+
+trl library - Transformer Reinforcement Learning
+CUDA - Computer Unified Device Architecture
+
+SmolLM2 - Small Language Model 2
+--------------------------------
+Private AI : Ollama : 
+------------------
+
+1. Ollama
+
+2. LangChain : 
+--------------
+- Langchain is open-source framework used to build AI applications using Large language Models(LLMs) such as GPT, Claude and Llama.
+- Without LangChain, you may need to write separate code to:
+
+Connect to an LLM.
+Manage conversation history.
+Retrieve information from documents.
+Connect external tools and APIs.	
+Process the LLM's responses.
+
+
+LangChain	Framework for building applications using LLMs
+LangGraph	Framework for building stateful AI agents and workflows
+
+LangChain: Helps build LLM-powered applications.
+MCP: Standardizes how AI applications connect to external tools and data sources.
+LangGraph: Helps manage complex, stateful AI agent workflows.
+
+3. Long Text Chunk - Longchain
+
+4. Vectorization - spacy 
+	- py -m pip install -U spacy
+	- py -m spacy download en_core_web_md
+
+5. Chat with your Note
+6. Chat with your diary
+
+-------------------------------------------------
+3. Crew AI : 
+- CrewAI is a framework used to create and manage multiple AI agents that work together to complete a task.
+- Create Virtual Environment because all the packages internally might use same packages and different versions that might introduce conflicts. 
+
+Refer the file.... for installation
+
+
+--------------------------------------------
+4. Hugging Face : 
+
+Hugging Face is an AI platform where developers can find, download, use, train, and share AI models.
+
+-----------------------------
+5. Unsloth : Fine tune LLMs
+
+- Unsloth is an open-source AI framework that helps you fine-tune Large Language Models (LLMs) faster while using less GPU memory.
+- In simple terms, Unsloth helps you customize an existing AI model using your own data.
+
+Hugging Face: Download a pretrained model such as Llama 3.1.
+Unsloth: Fine-tune the model using your custom dataset.
+LoRA/QLoRA: Use memory-efficient fine-tuning techniques.
+Ollama: Run the customized model locally.
+
+- Tokenizer, IDs, embeddings, 2048 numbers - 8 dimension values, Logit, Probability 49153 (SoftMax Formula)
+
+Fine-tune : QLoRA 
+Q - Quantized 
+LoRA - Low Rank Adaption
+
+------------------------------------
+6. PyTorch :
+
+- PyTorch is an open-source Python library used to build, train, and run Artificial Intelligence (AI) and Deep Learning models.
+
+# json: for reading the .json dataset files.
+# os: for building file paths that work on any operating system.
+# torch: PyTorch — the deep learning framework that runs everything on the GPU.
+# FastLanguageModel: Unsloth's optimized wrapper to load and patch LLMs for
+#   faster training (2x speed boost, lower VRAM usage).
+# SFTTrainer: "Supervised Fine-Tuning Trainer" from the trl library.
+#   It handles the training loop: feeding data, computing loss, updating weights.
+# SFTConfig: configuration object that holds all training hyperparameters.
+# TrainerCallback: base class for creating custom hooks that run during training
+#   (we use it to implement early stopping).
+# Dataset: a Hugging Face object that stores our training examples in a format
+#   the trainer can iterate over efficiently.
+
+------------------------------------------
+7. SmolLM2 :
+
+- SmolLM2 (Small Language Model 2) is a family of lightweight, open-source AI language models developed by Hugging Face.
+- It is designed to run efficiently on devices with limited computing resources.
+
+
+

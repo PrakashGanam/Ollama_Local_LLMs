@@ -1,0 +1,29 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+
+# Local virtual environments
+.venv/
+venv/
+myenv/
+myenv_py315_backup/
+
+# Local secrets and user data
+.env
+.env.*
+!.env.example
+diary.json
+fine_tune/personal_data*.json
+
+# Downloaded models, fine-tuning outputs, and runtime artifacts
+personal_model/
+models/
+*.log
+docs/*.pdf
+Create+Virtual+Environment+on+Power+Shell.txt
+
+# Editor and operating-system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
